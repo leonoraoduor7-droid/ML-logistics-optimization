@@ -1,0 +1,15 @@
+{
+  "roc_auc": 0.9089,
+  "recall": 0.8037,
+  "precision": 0.7197,
+  "f1": 0.7594,
+  "accuracy": 0.8547,
+  "r2": 0.9119,
+  "mae": 7.792,
+  "rmse": 43.519,
+  "mape": 23.96,
+  "within_1hr": 31.2,
+  "within_2hrs": 51.7,
+  "delay_rate": 28.5,
+  "n_test": 750
+}

@@ -1,0 +1,15 @@
+pandas
+numpy
+scikit-learn
+xgboost
+optuna
+mlflow
+shap
+fastapi
+uvicorn
+streamlit
+python-dotenv
+openpyxl
+scipy
+matplotlib
+seaborn

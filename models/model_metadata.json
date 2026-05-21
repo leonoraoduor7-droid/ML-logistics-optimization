@@ -1,0 +1,12 @@
+{
+  "project": "ML Logistics Optimisation",
+  "classifier": "XGBClassifier",
+  "regressor": "XGBRegressor",
+  "threshold": 0.4,
+  "serialised_at": "2026-05-21 06:07",
+  "classifier_params": {
+    "learning_rate": 0.011384455517167349,
+    "max_depth": 7,
+    "n_estimators": 145
+  }
+}
